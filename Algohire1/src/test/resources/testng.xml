@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Hotel Automation Suite">
+
+    <test name="Hotel UI Tests">
+
+        <packages>
+            <package name="com.example.tests"/>
+        </packages>
+
+    </test>
+
+</suite>
